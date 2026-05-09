@@ -1,0 +1,245 @@
+/* ================================
+   RESET & BASE
+   ================================ */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f5f3ee;
+    color: #1a1a1a;
+}
+
+/* ================================
+   HERO
+   ================================ */
+.hero {
+    background: #0d1b2e;
+    color: #f0e8d0;
+    padding: 3rem 2rem 2.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-grid {
+    position: absolute;
+    inset: 0;
+    background:
+        repeating-linear-gradient(90deg, rgba(196,160,80,0.05) 0px, rgba(196,160,80,0.05) 1px, transparent 1px, transparent 60px),
+        repeating-linear-gradient(0deg, rgba(196,160,80,0.05) 0px, rgba(196,160,80,0.05) 1px, transparent 1px, transparent 60px);
+    pointer-events: none;
+}
+
+.hero-inner {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-label {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #c4a050;
+    margin-bottom: 0.6rem;
+}
+
+.hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.4rem;
+    line-height: 1.15;
+    margin-bottom: 0.6rem;
+}
+
+.hero h1 em {
+    font-style: italic;
+    color: #c4a050;
+}
+
+.hero-sub {
+    font-size: 13px;
+    color: rgba(240, 232, 208, 0.55);
+    font-weight: 300;
+}
+
+/* ================================
+   LAYOUT
+   ================================ */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+}
+
+.section {
+    padding-top: 1.75rem;
+}
+
+.section-title {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 1rem;
+}
+
+.divider {
+    height: 1px;
+    background: #e2ddd5;
+    margin-top: 1.75rem;
+}
+
+/* ================================
+   TOOLS GRID
+   ================================ */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+}
+
+.tool-card {
+    background: #ffffff;
+    border: 1px solid #e8e3da;
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+}
+
+.tool-head {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 7px;
+}
+
+.tool-icon-wrap {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    background: #f0ebe3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.tool-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a1a1a;
+    flex: 1;
+}
+
+.tool-level {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.lvl-a {
+    background: #1a2410;
+    color: #c4a050;
+}
+
+.lvl-b {
+    background: #f0ebe3;
+    color: #777;
+    border: 1px solid #e2ddd5;
+}
+
+.tool-desc {
+    font-size: 11.5px;
+    color: #666;
+    line-height: 1.55;
+}
+
+/* ================================
+   LÉGENDE
+   ================================ */
+.legende-row {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.legende-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legende-desc {
+    font-size: 12px;
+    color: #888;
+}
+
+/* ================================
+   RETOUR
+   ================================ */
+.back-wrap {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.btn-back {
+    display: inline-block;
+    font-size: 13px;
+    color: #0d1b2e;
+    border: 1px solid #c8c2b8;
+    border-radius: 6px;
+    padding: 0.55rem 1.25rem;
+    text-decoration: none;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.btn-back:hover {
+    background: #f0ebe3;
+    border-color: #a89e92;
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+footer {
+    background-color: #0d1b2e;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.85rem;
+}
+
+footer span {
+    color: #c4a050;
+}
+
+footer .btn {
+    display: inline-block;
+    margin: 0.5rem 0.25rem 0;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    padding: 0.4rem 1rem;
+    text-decoration: none;
+    transition: color 0.15s, border-color 0.15s;
+}
+
+footer .btn:hover {
+    color: #c4a050;
+    border-color: #c4a050;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 1.8rem; }
+    .tools-grid { grid-template-columns: 1fr; }
+    .legende-row { flex-direction: column; gap: 0.75rem; }
+}
